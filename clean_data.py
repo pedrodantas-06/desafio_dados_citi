@@ -81,7 +81,7 @@ def main():
         'media_Avaliacao_Comportamental': round(ac_media, 2),
         'media_Engajamento_PIGs': round(eng_media, 4),
         'count_total': len(df),
-        'duplicatas_dropadas': int(duplicatas_dropadas),
+        'duplicates_dropped': int(duplicatas_dropadas),
         'count_em_destaque': int((df['Status_Membro'] == 'Em Destaque').sum()),
         'count_padrao': int((df['Status_Membro'] == 'Padrão').sum())
     }
